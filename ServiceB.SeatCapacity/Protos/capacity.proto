@@ -1,0 +1,30 @@
+﻿syntax = "proto3";
+option csharp_namespace = "Capacity.Contracts";
+package capacity;
+service CapacityService {
+  rpc GetAvailability (AvailabilityRequest) returns (CapacityReply);
+  rpc Reserve (ReserveRequest) returns (CapacityReply);
+  rpc Adjust (AdjustRequest) returns (CapacityReply);
+  rpc Release (ReleaseRequest) returns (CapacityReply);
+}
+message AvailabilityRequest {
+  string resource_id = 1;
+}
+message ReserveRequest {
+  string reservation_id = 1;
+  string resource_id = 2;
+  int32 seats = 3;
+}
+message AdjustRequest {
+  string reservation_id = 1;
+  int32 new_seats = 2;
+}
+message ReleaseRequest {
+  string reservation_id = 1;
+}
+message CapacityReply {
+  string resource_id = 1;
+  int32 total = 2;
+  int32 reserved = 3;
+  int32 available = 4;
+}

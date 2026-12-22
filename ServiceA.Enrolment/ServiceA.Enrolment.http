@@ -1,0 +1,6 @@
+@ServiceA.Enrolment_HostAddress = http://localhost:5155
+
+GET {{ServiceA.Enrolment_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

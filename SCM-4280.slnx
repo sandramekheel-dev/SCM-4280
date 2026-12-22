@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ServiceA.Enrolment/ServiceA.Enrolment.csproj" />
+  <Project Path="ServiceB.SeatCapacity/ServiceB.SeatCapacity.csproj" />
+</Solution>
